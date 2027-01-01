@@ -36,3 +36,4 @@ date,side,entry_time,exit_time,entry,exit,reason,gross_pts_nq,net_pts_nq,code_ve
 2026-12-23,0,,,,,flat,0.0,0.0,e947b9b3de13
 2026-12-29,0,,,,,flat,0.0,0.0,e947b9b3de13
 2026-12-30,-1,14:00,15:30,667.9547,668.65,stop,-28.51,-29.36,e947b9b3de13
+2026-12-31,-1,10:30,15:30,664.04,662.9309,stop,45.47,44.62,e947b9b3de13
